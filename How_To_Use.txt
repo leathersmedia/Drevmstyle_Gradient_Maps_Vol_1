@@ -1,0 +1,19 @@
+Thank you for purchasing Drevmstyle Gradient Maps Vol.1!
+
+Step 1: Locate the Gradient File
+First, locate the gradient file that you want to upload to Adobe Photoshop. It should be in a .GRD (Photoshop Gradient).
+
+Step 2: Open the Gradient Panel
+Once you have the gradient file ready, follow these steps to open the Gradient panel in Adobe Photoshop:
+
+Launch Adobe Photoshop on your computer.
+Go to the top menu and click on "Window."
+From the drop-down menu, select "Gradient" to open the Gradient panel.
+Step 3: Import the Gradient File
+With the Gradient panel open, import the gradient file into Adobe Photoshop by following these steps:
+
+In the Gradient panel, click on the small settings icon (usually represented by three lines or dots).
+From the options that appear, select "Import Gradient."
+A file browser window will open. Locate and select the gradient file you want to upload.
+Click on "Load" or "Import" to import the gradient file into Adobe Photoshop.
+The imported gradient will now be available in the Gradient panel, and you can select and use it for your projects.
